@@ -1,50 +1,40 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rienregalado/rienregalado/main/assets/hero-rienregalado-profile.svg" alt="Rien Regalado, Founder and Principal Builder, Nexarion Technologies" width="100%">
+</p>
+
 # Rien Regalado
 
-**Owner / Principal at [Nexarion Technologies, LLC](https://github.com/Nexarion-Technologies)**  
-Enterprise applications, systems integration, operational AI, workflow automation, data governance, and infrastructure operations.
+**Founder & Principal Builder at [Nexarion Technologies](https://www.nexariontechnologies.com/)**
+Practical IT operations, workflow automation, and systems engineering for operators in Midland, Odessa, and the Permian Basin, Texas.
 
-I build practical systems that connect business operations, applications, APIs, automation, data platforms, observability, and AI without surrendering control of security, evidence, or supportability.
+![Synthetic Data Only](https://img.shields.io/badge/-Synthetic%20Data%20Only-009B00?style=flat-square) ![Public-Safe](https://img.shields.io/badge/-Public--Safe%20Engineering-009B00?style=flat-square)
 
-My background spans distributed IT operations, infrastructure modernization, Microsoft 365 and Azure administration, enterprise-application architecture, service integration, workflow orchestration, operational documentation, and field-facing technology. I previously supported technology operations across 25 locations, approximately 300 users, and roughly 1,000 endpoints while coordinating four internal technicians and three contractor groups. I am most useful where software, infrastructure, and real operating constraints collide.
+*Stabilize. Secure. Automate.*
 
-## Current focus
+I build systems that connect business operations, applications, APIs, automation, data, observability, and AI, without giving up control of security, evidence, or supportability. Nexarion is where that work happens: owner-led, built for operators, and focused on technology that behaves like a system instead of a pile of emergencies.
 
-- **Enterprise applications:** application portfolios, ERP/CRM boundaries, source-of-truth ownership, data stewardship, integration roadmaps, and supportable operating models.
-- **Operational AI:** bounded context, source provenance, read-only defaults, structured outputs, evaluation, and human approval around consequential actions.
-- **Workflow engineering:** n8n orchestration, validation, retries, exception handling, evidence records, and supportable runbooks.
-- **API and service integration:** REST/JSON services, bridge patterns, authentication boundaries, health/readiness endpoints, metrics, and durable state.
-- **Data and observability:** PostgreSQL, object storage, Redis, logs, metrics, dashboards, smoke tests, and traceable operational evidence.
-- **Security and resilience:** least privilege, credential custody, approval gates, backup and restore planning, incident readiness, and documented change control.
+## What I build
 
-## Nexarion Technologies
+- **IT operations that hold up:** endpoint and server operations, Microsoft 365 and Azure administration, patch cadence, identity, backup and restore planning, and living documentation.
+- **Workflow automation:** n8n orchestration with input validation, retries, fail-closed exception paths, evidence records, and runbooks someone else can support.
+- **MCP and operational AI:** bounded context, source provenance, read-only defaults, structured outputs, evaluation, and human approval around consequential actions.
+- **API and service integration:** REST/JSON bridges, authentication boundaries, health and readiness endpoints, metrics, trace IDs, and durable state.
+- **Resilient systems:** least privilege, credential custody, approval gates, observability, incident readiness, and documented change control.
 
-[Nexarion Technologies](https://www.nexariontechnologies.com/) is an owner-led technology operations and engineering company built around a simple premise: technology should behave like a system, not a pile of emergencies.
+## Featured public demos
 
-Its **Keystone** operating model connects visibility, policy, secure platforms, automation, audit, resilience, and continuous improvement. The public description is intentionally high-level; private specifications, client environments, and implementation details remain private.
+Four public repositories under [Nexarion-Technologies](https://github.com/Nexarion-Technologies). Each uses synthetic data and sanitized architecture.
 
-## Public engineering portfolio
+| Demo | What it shows | Stack |
+|---|---|---|
+| [**mcp-operations-context-demo**](https://github.com/Nexarion-Technologies/mcp-operations-context-demo) | Read-only MCP server with bounded search, revision-bound fetch, source identifiers, content hashes, and conservative publication controls. | Python 3.11+ · MCP |
+| [**n8n-ai-workflow-demo**](https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo) | Webhook intake, input validation, a synthetic read-only service call, response validation, fail-closed branches, and evidence output. | Python 3.11+ · n8n · Docker Compose |
+| [**api-bridge-health-demo**](https://github.com/Nexarion-Technologies/api-bridge-health-demo) | FastAPI bridge with health, readiness, version, schema, metrics, bounded upstream reads, provenance, and tests. | Python 3.11+ · FastAPI |
+| [**ai-prompt-eval-harness**](https://github.com/Nexarion-Technologies/ai-prompt-eval-harness) | Deterministic evaluation of source grounding, abstention, read-only posture, forbidden action claims, structured-output contracts, and regression gates. | Python 3.11+ |
 
-### [Enterprise Applications, Integration & Governance](portfolio/enterprise-applications-integration-governance.md)
+I also maintain a sanitized case study on [enterprise applications, integration, and governance](portfolio/enterprise-applications-integration-governance.md).
 
-A sanitized case study connecting multi-site operations, application roadmaps, ERP/CRM architecture, integration engineering, data stewardship, vendor and leadership practices, and governed automation.
-
-### [MCP Operations Context Demo](https://github.com/Nexarion-Technologies/mcp-operations-context-demo)
-
-A synthetic, read-only MCP service demonstrating bounded search, revision-bound fetch, source identifiers, content hashes, and conservative publication controls.
-
-### [n8n AI Workflow Demo](https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo)
-
-A sanitized workflow demonstrating webhook intake, input validation, a synthetic service call, response validation, fail-closed paths, and evidence output.
-
-### [API Bridge Health Demo](https://github.com/Nexarion-Technologies/api-bridge-health-demo)
-
-A production-shaped FastAPI bridge pattern with health, readiness, version, schema, metrics, bounded upstream access, retries, trace IDs, and tests.
-
-### [AI Prompt Evaluation Harness](https://github.com/Nexarion-Technologies/ai-prompt-eval-harness)
-
-A deterministic evaluation harness for source grounding, abstention, read-only posture, forbidden action claims, structured-output contracts, and regression gates.
-
-## Engineering approach
+## How I work
 
 ```mermaid
 flowchart LR
@@ -57,17 +47,24 @@ flowchart LR
     E --> R[Review and improvement]
 ```
 
-The recurring themes are straightforward:
+1. Define the boundary before building the automation.
+2. Keep source and execution authority separate.
+3. Validate inputs and outputs explicitly.
+4. Preserve provenance and evidence.
+5. Make failure visible and recoverable.
+6. Leave enough documentation for someone else to support the result.
 
-1. define the boundary before building the automation;
-2. keep source and execution authority separate;
-3. validate inputs and outputs explicitly;
-4. preserve provenance and evidence;
-5. make failure visible and recoverable;
-6. leave enough documentation for someone else to support the result.
+My operating background is distributed IT operations: 25 locations, roughly 300 users, and about 1,000 endpoints, with internal technicians and contractor groups. I am most useful where software, infrastructure, and real operating constraints collide.
 
 ## Public and private work
 
-The repositories linked here use synthetic data and sanitized architecture. They are public proofs of engineering patterns, not mirrors of private GitLab repositories, client environments, credentials, internal topology, or production exports.
+The repositories linked here are public proofs of engineering patterns. They are not mirrors of private repositories, client environments, credentials, internal topology, or production exports.
 
-I remain open to employment, technical partnerships, and collaboration where practical systems engineering matters more than decorative AI claims.
+## Connect
+
+- **Website:** [nexariontechnologies.com](https://www.nexariontechnologies.com/)
+- **Email:** [info@nexarion.tech](mailto:info@nexarion.tech)
+- **LinkedIn:** [Nexarion Technologies](https://www.linkedin.com/company/nexariontechnologies/)
+- **GitHub organization:** [Nexarion-Technologies](https://github.com/Nexarion-Technologies)
+
+*Technical partnerships and collaboration are welcome where practical systems engineering matters more than decorative AI claims.*
